@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banco Aurora | Solidez y Confianza</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- BARRA SUPERIOR -->
+    <div class="top-bar">
+        <div class="container">
+            <span><i class="fas fa-phone-alt"></i> 809-555-0199 | Santo Domingo, RD</span>
+            <div class="top-links">
+                <a href="#" onclick="mostrarSeccion('contacto-agente-page')">Atención al Cliente</a>
+                <a href="#" onclick="mostrarSeccion('login-page')">Banca Virtual</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- HEADER PRINCIPAL -->
+    <header>
+        <div class="container nav-container">
+            <div class="logo" onclick="mostrarSeccion('home-page')" style="cursor: pointer;">
+                <i class="fas fa-landmark"></i> BANCO <span>AURORA</span>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#" onclick="mostrarSeccion('home-page')">Inicio</a></li>
+                    <li><a href="#" onclick="mostrarSeccion('productos-page')">Productos</a></li>
+                    <li><a href="#" onclick="mostrarSeccion('simulador-page')">Simulador</a></li>
+                    <li><a href="#" onclick="mostrarSeccion('login-page')" class="btn-nav-login">Ingresar</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ================= PÁGINA: INICIO (HOME) ================= -->
+    <main id="home-page" class="page-section active">
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Tu futuro financiero comienza aquí</h1>
+                <p>Banca moderna, segura y cerca de ti. Descubre nuestras nuevas tasas preferenciales.</p>
+                <div class="hero-buttons">
+                    <button class="btn-primary" onclick="mostrarSeccion('productos-page')">Ver Productos</button>
+                    <button class="btn-secondary" onclick="mostrarSeccion('simulador-page')">Simular Préstamo</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="container section-padding">
+            <h2 class="section-title">¿Por qué elegir Banco Aurora?</h2>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Seguridad Total</h3>
+                    <p>Tus fondos protegidos con la mejor tecnología de encriptación.</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-mobile-alt"></i>
+                    <h3>App Móvil 24/7</h3>
+                    <p>Controla tus finanzas desde cualquier lugar del mundo.</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-hand-holding-usd"></i>
+                    <h3>Mejores Tasas</h3>
+                    <p>Competimos para darte el mejor rendimiento en tus ahorros.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ================= PÁGINA: PRODUCTOS FINANCIEROS ================= -->
+    <main id="productos-page" class="page-section">
+        <div class="page-header bg-blue">
+            <div class="container">
+                <h1>Nuestros Productos Financieros</h1>
+                <p>Soluciones diseñadas para cada etapa de tu vida.</p>
+            </div>
+        </div>
+
+        <div class="container section-padding">
+            <h3 class="sub-title">Cuentas de Ahorro e Inversión</h3>
+            <div class="products-grid">
+                <!-- Producto 1 -->
+                <div class="product-card">
+                    <div class="card-header">
+                        <h4>Cuenta Ahorro Joven</h4>
+                        <span class="badge">Popular</span>
+                    </div>
+                    <div class="card-body">
+                        <ul>
+                            <li><i class="fas fa-check"></i> Sin costo de mantenimiento</li>
+                            <li><i class="fas fa-check"></i> Apertura con RD$500</li>
+                            <li><i class="fas fa-check"></i> Tarjeta de Débito Gratis</li>
+                            <li><i class="fas fa-percent"></i> Tasa: 4.5% anual</li>
+                        </ul>
+                        <button class="btn-full" onclick="mostrarSeccion('solicitud-page')">Abrir Cuenta</button>
+                    </div>
+                </div>
+
+                <!-- Producto 2 -->
+                <div class="product-card highlight">
+                    <div class="card-header">
+                        <h4>Cuenta Corriente Premium</h4>
+                        <span class="badge gold">Empresarial</span>
+                    </div>
+                    <div class="card-body">
+                        <ul>
+                            <li><i class="fas fa-check"></i> Chequera ilimitada</li>
+                            <li><i class="fas fa-check"></i> Sobregiro automático</li>
+                            <li><i class="fas fa-check"></i> Gestor de cuenta dedicado</li>
+                            <li><i class="fas fa-percent"></i> Tasa: 5.0% anual</li>
+                        </ul>
+                        <button class="btn-full" onclick="mostrarSeccion('solicitud-page')">Abrir Cuenta</button>
+                    </div>
+                </div>
+
+                <!-- Producto 3 -->
+                <div class="product-card">
+                    <div class="card-header">
+                        <h4>Plazo Fijo Aurora</h4>
+                        <span class="badge">Inversión</span>
+                    </div>
+                    <div class="card-body">
+                        <ul>
+                            <li><i class="fas fa-check"></i> Plazos de 30 a 360 días</li>
+                            <li><i class="fas fa-check"></i> Pago de intereses mensual</li>
+                            <li><i class="fas fa-check"></i> Renovación automática</li>
+                            <li><i class="fas fa-percent"></i> Tasa: Hasta 8.5% anual</li>
+                        </ul>
+                        <button class="btn-full" onclick="mostrarSeccion('solicitud-page')">Invertir Ahora</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- ================= PÁGINA: SOLICITUD DE PRODUCTO (FORMULARIO) ================= -->
+    <main id="solicitud-page" class="page-section">
+        <div class="page-header bg-dark">
+            <div class="container">
+                <h1>Solicitud de Producto Financiero</h1>
+                <p>Completa el formulario y un ejecutivo te contactará para finalizar el proceso de aprobación.</p>
+            </div>
+        </div>
+
+        <div class="container section-padding">
+            <div class="form-container">
+                <form onsubmit="enviarSolicitudCuenta(event)">
+                    <div class="form-row">
+                        <div class="input-group">
+                            <label>Nombre</label>
+                            <input type="text" required placeholder="Tu nombre">
+                        </div>
+                        <div class="input-group">
+                            <label>Apellido</label>
+                            <input type="text" required placeholder="Tu apellido">
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="input-group">
+                            <label>Cédula de Identidad</label>
+                            <input type="text" required placeholder="Ej: 001-1234567-8">
+                        </div>
+                        <div class="input-group">
+                            <label>Teléfono</label>
+                            <input type="tel" required placeholder="Ej: 809-555-0000">
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Correo Electrónico</label>
+                        <input type="email" required placeholder="nombre@ejemplo.com">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Tipo de Producto de Interés</label>
+                        <select id="tipo-producto-select" required>
+                            <option value="">Seleccione una opción...</option>
+                            <option value="joven">Cuenta Ahorro Joven</option>
+                            <option value="premium">Cuenta Corriente Premium</option>
+                            <option value="plazo">Plazo Fijo</option>
+                            <option value="prestamo">Préstamo Personal / Crédito</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="btn-submit-large">Enviar Solicitud</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <!-- ================= PÁGINA: ATENCIÓN AL CLIENTE ================= -->
+    <main id="contacto-agente-page" class="page-section">
+        <div class="page-header bg-blue">
+            <div class="container">
+                <h1>Atención al Cliente</h1>
+                <p>¿Tienes dudas? Déjanos un mensaje y un agente te atenderá a la brevedad.</p>
+            </div>
+        </div>
+
+        <div class="container section-padding">
+            <div class="form-container small-form">
+                <form onsubmit="enviarMensajeAgente(event)">
+                    <div class="input-group">
+                        <label>Nombre Completo</label>
+                        <input type="text" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Correo Electrónico</label>
+                        <input type="email" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Asunto</label>
+                        <select>
+                            <option>Consulta General</option>
+                            <option>Reclamo</option>
+                            <option>Soporte Técnico</option>
+                            <option>Denuncia</option>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <label>Mensaje</label>
+                        <textarea rows="5" required placeholder="Describa su consulta..."></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit-large">Enviar Mensaje al Agente</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <!-- ================= PÁGINA: SIMULADOR ================= -->
+    <main id="simulador-page" class="page-section">
+        <div class="page-header bg-dark">
+            <div class="container">
+                <h1>Simulador de Créditos</h1>
+                <p>Calcula tu cuota mensual de forma rápida y transparente.</p>
+            </div>
+        </div>
+
+        <div class="container section-padding">
+            <div class="simulator-container">
+                <div class="sim-form">
+                    <h3>Detalles del Préstamo</h3>
+                    <div class="input-group">
+                        <label>Tipo de Préstamo</label>
+                        <select id="tipo-prestamo">
+                            <option value="0.01">Personal (1% mensual)</option>
+                            <option value="0.008">Vehicular (0.8% mensual)</option>
+                            <option value="0.012">Hipotecario (1.2% mensual)</option>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <label>Monto (RD$)</label>
+                        <input type="number" id="monto" placeholder="Ej: 500000">
+                    </div>
+                    <div class="input-group">
+                        <label>Plazo (Meses)</label>
+                        <input type="range" id="plazo-rango" min="6" max="60" value="12" oninput="document.getElementById('plazo').value = this.value">
+                        <input type="number" id="plazo" value="12" readonly>
+                    </div>
+                    <button class="btn-calculate" onclick="calcularPrestamo()">Calcular Cuota</button>
+                </div>
+
+                <div class="sim-result" id="resultado-simulador" style="display: none;">
+                    <h3>Resultado Estimado</h3>
+                    <div class="result-big">
+                        <span>Cuota Mensual:</span>
+                        <h2 id="valor-cuota">RD$ 0.00</h2>
+                    </div>
+                    <div class="result-details">
+                        <p>Total a Pagar: <span id="total-pagar">RD$ 0.00</span></p>
+                        <p>Total Intereses: <span id="total-interes">RD$ 0.00</span></p>
+                    </div>
+                    <!-- BOTÓN ACTUALIZADO PARA IR AL FORMULARIO -->
+                    <button class="btn-solicitar" onclick="solicitarDesdeSimulador()">Solicitar este Préstamo</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- ================= PÁGINA: LOGIN ================= -->
+    <main id="login-page" class="page-section">
+        <div class="login-wrapper">
+            <div class="login-box">
+                <div class="login-header">
+                    <i class="fas fa-lock"></i>
+                    <h2>Banca en Línea</h2>
+                    <p>Acceso seguro para clientes</p>
+                </div>
+                <form onsubmit="iniciarSesion(event)">
+                    <div class="input-group">
+                        <label>Usuario / Cédula</label>
+                        <input type="text" required placeholder="Ingresa tu usuario">
+                    </div>
+                    <div class="input-group">
+                        <label>Contraseña</label>
+                        <input type="password" required placeholder="••••••••">
+                    </div>
+                    <div class="login-options">
+                        <label><input type="checkbox"> Recordarme</label>
+                        <a href="#">¿Olvidaste tu clave?</a>
+                    </div>
+                    <button type="submit" class="btn-login-full">Ingresar</button>
+                </form>
+                <div class="login-footer">
+                    <p>¿No eres cliente? <a href="#" onclick="mostrarSeccion('solicitud-page')">Abre tu cuenta aquí</a></p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h4>Banco Aurora</h4>
+                    <p>Av. Winston Churchill 120, Torre Financiera, Santo Domingo.</p>
+                </div>
+                <div>
+                    <h4>Enlaces</h4>
+                    <ul>
+                        <li><a href="#" onclick="mostrarSeccion('productos-page')">Cuentas</a></li>
+                        <li><a href="#" onclick="mostrarSeccion('simulador-page')">Préstamos</a></li>
+                        <li><a href="#" onclick="mostrarSeccion('contacto-agente-page')">Atención al Cliente</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Legal</h4>
+                    <p>Supervisado por la Superintendencia de Bancos.</p>
+                    <p>&copy; 2023 Banco Aurora S.A.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT PARA NAVEGACIÓN Y FUNCIONES -->
+    <script>
+        // Función para cambiar entre "páginas"
+        function mostrarSeccion(idSeccion) {
+            const secciones = document.querySelectorAll('.page-section');
+            secciones.forEach(sec => sec.classList.remove('active'));
+            document.getElementById(idSeccion).classList.add('active');
+            window.scrollTo(0, 0);
+        }
+
+        // Función del Simulador
+        function calcularPrestamo() {
+            const monto = parseFloat(document.getElementById('monto').value);
+            const plazo = parseInt(document.getElementById('plazo').value);
+            const tasa = parseFloat(document.getElementById('tipo-prestamo').value);
+
+            if (!monto || !plazo) {
+                alert("Por favor ingrese un monto válido.");
+                return;
+            }
+
+            const cuota = (monto * tasa) / (1 - Math.pow(1 + tasa, -plazo));
+            const totalPagar = cuota * plazo;
+            const totalInteres = totalPagar - monto;
+
+            document.getElementById('valor-cuota').innerText = "RD$ " + cuota.toFixed(2);
+            document.getElementById('total-pagar').innerText = "RD$ " + totalPagar.toFixed(2);
+            document.getElementById('total-interes').innerText = "RD$ " + totalInteres.toFixed(2);
+
+            document.getElementById('resultado-simulador').style.display = "block";
+        }
+
+        // NUEVA FUNCIÓN: Redirigir desde el simulador al formulario
+        function solicitarDesdeSimulador() {
+            // Opcional: Podrías pre-seleccionar "Préstamo" en el formulario
+            const selectProducto = document.getElementById('tipo-producto-select');
+            selectProducto.value = "prestamo";
+            
+            // Redirigir
+            mostrarSeccion('solicitud-page');
+        }
+
+        // Función Login Simulado
+        function iniciarSesion(e) {
+            e.preventDefault();
+            const btn = document.querySelector('.btn-login-full');
+            const originalText = btn.innerText;
+            
+            btn.innerText = "Verificando...";
+            btn.style.opacity = "0.7";
+
+            setTimeout(() => {
+                alert("¡Bienvenido al Banco Aurora! Has iniciado sesión correctamente.");
+                btn.innerText = originalText;
+                btn.style.opacity = "1";
+                mostrarSeccion('home-page');
+            }, 1500);
+        }
+
+        // FUNCIÓN: Enviar Solicitud de Cuenta/Préstamo
+        function enviarSolicitudCuenta(e) {
+            e.preventDefault();
+            const btn = document.querySelector('#solicitud-page .btn-submit-large');
+            const originalText = btn.innerText;
+            
+            btn.innerText = "Procesando...";
+            btn.disabled = true;
+
+            setTimeout(() => {
+                // Mensaje dinámico dependiendo de si es préstamo o cuenta (simplificado aquí)
+                alert("¡Solicitud Recibida!\n\nGracias por elegir Banco Aurora. Un ejecutivo se pondrá en contacto contigo en las próximas 24 horas para validar tus documentos y proceder con la aprobación.");
+                
+                btn.innerText = "¡Enviado!";
+                btn.style.backgroundColor = "#28a745";
+                e.target.reset();
+                
+                setTimeout(() => {
+                    btn.innerText = originalText;
+                    btn.disabled = false;
+                    btn.style.backgroundColor = "";
+                    mostrarSeccion('home-page');
+                }, 3000);
+            }, 1500);
+        }
+
+        // FUNCIÓN: Enviar Mensaje a Agente
+        function enviarMensajeAgente(e) {
+            e.preventDefault();
+            const btn = document.querySelector('#contacto-agente-page .btn-submit-large');
+            const originalText = btn.innerText;
+
+            btn.innerText = "Enviando...";
+            
+            setTimeout(() => {
+                alert("Mensaje Enviado Correctamente.\n\nTu caso ha sido asignado a un agente de servicio al cliente. Te responderemos a tu correo electrónico lo antes posible.");
+                btn.innerText = originalText;
+                e.target.reset();
+                mostrarSeccion('home-page');
+            }, 1500);
+        }
+    </script>
+</body>
+</html>
